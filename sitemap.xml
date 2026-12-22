@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://phamtienthang2510.github.io/headsdown-site/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phamtienthang2510.github.io/headsdown-site/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://phamtienthang2510.github.io/headsdown-site/?lang=vi"/>
+  </url>
+  <url>
+    <loc>https://phamtienthang2510.github.io/headsdown-site/support.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phamtienthang2510.github.io/headsdown-site/privacy.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://phamtienthang2510.github.io/headsdown-site/terms.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
