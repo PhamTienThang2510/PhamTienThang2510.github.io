@@ -98,20 +98,30 @@ và `lang="vi"`, CSS tự hiện đúng khối theo `<html lang>`. Sửa chữ t
 
 ## 5. app-ads.txt (cho AdMob — quan trọng nếu muốn tối ưu doanh thu quảng cáo)
 
-AdMob chỉ xác thực được website của bạn nếu file `app-ads.txt` nằm ở **gốc tên miền**
-(`https://ten-mien.com/app-ads.txt`). Với `phamtienthang2510.github.io/ADHD-Game/` thì không
-được, vì file sẽ nằm ở `/ADHD-Game/app-ads.txt`. Vì vậy mục này cần tên miền riêng (mục 3).
+File `docs/app-ads.txt` đã có sẵn dòng AdMob, lấy từ chính project:
 
-Khi đã có tên miền:
+```
+google.com, pub-5473001642758916, DIRECT, f08c47fec0942fa0
+```
 
-1. AdMob → **Apps** → chọn Head Down → **app-ads.txt** → copy dòng `google.com, pub-…`.
-2. Đổi tên `app-ads.txt.example` → `app-ads.txt`, thay `pub-0000000000000000` bằng mã thật.
-3. Đặt file ở gốc `docs/` (khi đã gắn domain, `docs/app-ads.txt` phục vụ tại `/app-ads.txt`).
-4. Trong Play Console, ô *Website* phải đúng tên miền đó, rồi AdMob → App settings →
-   **Verify app-ads.txt** (Google quét lại mỗi 24h).
+- `pub-5473001642758916` lấy từ AdMob App ID trong
+  `Assets/GoogleMobileAds/Resources/GoogleMobileAdsSettings.asset`
+  (`ca-app-pub-5473001642758916~2864375901`), khớp với các ad unit trong
+  `Assets/Resources/SlushAdUnits.json`.
+- `f08c47fec0942fa0` là mã xác thực của Google, giữ nguyên.
 
-Chưa có mã thật thì **đừng** publish file này: một `app-ads.txt` sai mã có thể làm giảm
-khả năng phân phối quảng cáo.
+Điều kiện duy nhất: file phải nằm ở **gốc tên miền**, tức
+`https://phamtienthang2510.github.io/app-ads.txt`. Vì vậy site phải nằm trong repo
+`PhamTienThang2510.github.io` (repo user site, phục vụ ngay tại gốc), **không** dùng repo
+`headsdown-site` — khi đó file thành `/headsdown-site/app-ads.txt` và Google không đọc.
+
+Nếu sau này AdMob đổi tài khoản hoặc thêm app khác: sửa đúng một dòng trong file, giữ nguyên
+`DIRECT, f08c47fec0942fa0`. Đừng publish `app-ads.txt` có mã không khớp app — Google có thể
+coi là không uỷ quyền và giảm phân phối quảng cáo.
+
+Sau khi file lên sóng: ô *Website* trong Play Console phải trỏ đúng
+`https://phamtienthang2510.github.io/`, rồi AdMob → App settings → **app-ads.txt** → **Verify**
+(Google quét lại mỗi 24 giờ).
 
 ## 6. Tách site sang repo riêng (nếu không muốn public cả project Unity)
 
